@@ -1,5 +1,7 @@
 # Da conversa ao workflow: evoluindo agentes com o Microsoft Agent Framework (.NET)
 
+> ▶️ **Watch the video (PT-BR):** [Da conversa ao Grafo: evoluindo agentes com o Microsoft Agent Framework (.NET)](https://www.youtube.com/watch?v=SV_VXHPalyE&list=PLagWy4RVE5D-zG5tHWz5f_Vt8Mp6p1F--) · Part of the [Microsoft Agent Framework series](https://github.com/carlosmachel/maf-azurebrasil-hub) on AzureBrasil.Cloud, with code for every episode.
+
 Quatro demos em C#/.NET sobre o mesmo cenário de negócio (um "Analista de
 Vendas"), cada uma adicionando uma camada diferente de controle — até trocar
 de eixo na última demo: em vez de UM agente com mais controle, vários agentes
